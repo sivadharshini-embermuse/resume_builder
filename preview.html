@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume Preview</title>
+    <link rel="stylesheet" href="detailsstyle.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div>
+            <button onclick="backbutton()">back</button>
+        </div>
+        <h1>Your Resume Preview</h1>
+
+        <div class="preview-section">
+            <div id="resume-content"></div>
+            
+        </div>
+    </div>
+    <div class="button-arrangement">
+    <button onclick="downloadResume()">Download as PDF</button>
+    </div>
+    <script src="previewscript.js"></script>
+</body>
+</html>

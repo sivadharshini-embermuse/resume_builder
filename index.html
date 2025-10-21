@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume Details</title>
+    <link rel="stylesheet" href="detailsstyle.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Enter Your Resume Details</h1>
+        <div class="form-section">
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="Your Name">
+
+            <label>Job Role</label>
+            <input type="text" id="jobrole" placeholder="job role">
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="you@example.com">
+
+            <label>Phone</label>
+            <input type="text" id="phone" placeholder="+91 9876543210">
+
+            <label>LinkedIn</label>
+            <input type="text" id="linkedin" placeholder="linkedin id">
+
+            <label>Summary</label>
+            <textarea id="summary" placeholder="Your summary details"></textarea>
+
+            <label>Skills (comma separated)</label>
+            <input type="text" id="skills" placeholder="HTML, CSS, JS, Python">
+            
+            <label>Projects</label>
+            <textarea id="projects" placeholder="List your projects"></textarea>
+
+            <label>Intenship</label>
+            <textarea id="intenship" placeholder="Your intenship details"></textarea>
+
+            <label>Education</label>
+            <textarea id="education" placeholder="Your education details"></textarea>
+
+            <label>Certificate</label>
+            <textarea id="certificate" placeholder="Your work Certificate"></textarea>
+
+            
+
+            <button onclick="saveDetails()">Go to Preview</button>
+        </div>
+    </div>
+
+    <script src="detailsscript.js"></script>
+</body>
+</html>
